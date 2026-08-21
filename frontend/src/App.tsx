@@ -1,143 +1,168 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import "./App.css";
 
-type GovernanceSystem = {
-  systemId: number;
-  systemCode: string;
-  systemName: string;
+type GovernanceModule = {
+  id: string;
+  shortName: string;
+  title: string;
+  sections: string[];
 };
 
+const governanceModules: GovernanceModule[] = [
+  {
+    id: "uarf",
+    shortName: "UARF",
+    title: "User Access Request Form",
+    sections: [
+      "Live UARF Record",
+      "Role-Based Access Matrix (RBAM)",
+      "Segregation of Duties (SoD) Conflict Matrix",
+      "Computerized Systems Inventory List (CSIL)",
+      "System Scope",
+      "Controlled Lists",
+      "Approval Routing",
+      "User Lifecycle",
+    ],
+  },
+  {
+    id: "configuration",
+    shortName: "Configuration",
+    title: "Configuration Baseline Register",
+    sections: [
+      "Baseline Register",
+      "Environments",
+      "Configuration Control Process",
+      "Access, Audit & Testing",
+    ],
+  },
+  {
+    id: "incidents",
+    shortName: "Security",
+    title: "IT/MIS Security Incidents Log",
+    sections: [
+      "Incident Register",
+      "Incident Response",
+      "Risk Classification",
+      "Backup Failures & Disaster Recovery",
+    ],
+  },
+  {
+    id: "assets",
+    shortName: "Assets",
+    title: "IT/MIS Asset Management System",
+    sections: [
+      "Inventory Scope",
+      "IT/MIS Equipment Management",
+      "User Assignment",
+      "Standard Workstation Configuration Baseline",
+      "Asset Lifecycle",
+    ],
+  },
+];
+
 function App() {
-  const [systems, setSystems] = useState<GovernanceSystem[]>([]);
-  const [systemCode, setSystemCode] = useState("");
-  const [systemName, setSystemName] = useState("");
-  const [loading, setLoading] = useState(true);
+  const [selectedSystem, setSelectedSystem] = useState<GovernanceModule | null>(null);
+  const [selectedSection, setSelectedSection] = useState<string | null>(null);
 
-  const loadSystems = async () => {
-    try {
-      const response = await fetch("http://localhost:8080/api/systems");
-      const data = await response.json();
-      setSystems(data);
-    } catch (error) {
-      console.error("Failed to load systems:", error);
-    } finally {
-      setLoading(false);
-    }
+  const goHome = () => {
+    setSelectedSystem(null);
+    setSelectedSection(null);
   };
 
-  useEffect(() => {
-    loadSystems();
-  }, []);
-
-  const handleAddSystem = async () => {
-    if (!systemCode.trim() || !systemName.trim()) {
-      alert("Please enter both system code and system name.");
-      return;
-    }
-
-    try {
-      const response = await fetch("http://localhost:8080/api/systems", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          systemCode,
-          systemName,
-        }),
-      });
-
-      if (!response.ok) {
-        throw new Error("Failed to create system");
-      }
-
-      setSystemCode("");
-      setSystemName("");
-
-      await loadSystems();
-    } catch (error) {
-      console.error("Failed to create system:", error);
-      alert("Could not create system.");
-    }
+  const goBackToSystem = () => {
+    setSelectedSection(null);
   };
+
+  if (selectedSystem && selectedSection) {
+    return (
+      <div className="app">
+        <header className="topbar">
+          <button className="back-button" onClick={goBackToSystem}>
+            ← Back
+          </button>
+          <div>
+            <h2>Governance System</h2>
+            <p>IT/MIS Governance Administration</p>
+          </div>
+        </header>
+
+        <main className="page-container">
+          <section className="page-card">
+            <h1>{selectedSection}</h1>
+            <p>This section will contain its records, forms and workflows.</p>
+          </section>
+        </main>
+      </div>
+    );
+  }
+
+  if (selectedSystem) {
+    return (
+      <div className="app">
+        <header className="topbar">
+          <button className="back-button" onClick={goHome}>
+            ← All Systems
+          </button>
+          <div>
+            <h2>Governance System</h2>
+            <p>IT/MIS Governance Administration</p>
+          </div>
+        </header>
+
+        <main className="page-container">
+          <section className="page-intro">
+            <h1>{selectedSystem.shortName}</h1>
+            <p>{selectedSystem.title}</p>
+          </section>
+
+          <section className="page-card">
+            <h3>Categories</h3>
+
+            <div className="categories-grid">
+              {selectedSystem.sections.map((section) => (
+                <button
+                  key={section}
+                  className="category-card"
+                  onClick={() => setSelectedSection(section)}
+                >
+                  <span>{section}</span>
+                  <strong>→</strong>
+                </button>
+              ))}
+            </div>
+          </section>
+        </main>
+      </div>
+    );
+  }
 
   return (
-    <div className="page">
-      <header className="topbar">
+    <div className="app">
+      <header className="topbar home-topbar">
         <div>
-          <h1>Governance System</h1>
+          <h2>Governance System</h2>
           <p>IT/MIS Governance Administration</p>
         </div>
       </header>
 
-      <main className="content">
-        <section className="section-header">
-          <div>
-            <h2>Systems</h2>
-            <p>Manage the systems available in the governance platform.</p>
-          </div>
+      <main className="page-container">
+        <section className="page-intro">
+          <h1>Access & IT/MIS Governance Systems</h1>
+          <p>Select one system to continue.</p>
         </section>
 
-        <section className="add-system-card">
-          <h3>Add System</h3>
-
-          <div className="form-row">
-            <div className="field">
-              <label>System Code</label>
-              <input
-                type="text"
-                placeholder="Example: ERP01"
-                value={systemCode}
-                onChange={(e) => setSystemCode(e.target.value)}
-              />
-            </div>
-
-            <div className="field">
-              <label>System Name</label>
-              <input
-                type="text"
-                placeholder="Example: Company ERP"
-                value={systemName}
-                onChange={(e) => setSystemName(e.target.value)}
-              />
-            </div>
-
-            <button onClick={handleAddSystem}>+ Add System</button>
-          </div>
-        </section>
-
-        <section className="table-card">
-          <div className="table-header">
-            <h3>Configured Systems</h3>
-            <span>{systems.length} system(s)</span>
-          </div>
-
-          {loading ? (
-            <p className="message">Loading systems...</p>
-          ) : systems.length === 0 ? (
-            <p className="message">No systems configured yet.</p>
-          ) : (
-            <table>
-              <thead>
-                <tr>
-                  <th>ID</th>
-                  <th>System Code</th>
-                  <th>System Name</th>
-                </tr>
-              </thead>
-
-              <tbody>
-                {systems.map((system) => (
-                  <tr key={system.systemId}>
-                    <td>{system.systemId}</td>
-                    <td>{system.systemCode}</td>
-                    <td>{system.systemName}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-        </section>
+        <div className="systems-grid">
+          {governanceModules.map((system) => (
+            <button
+              key={system.id}
+              className="system-card"
+              onClick={() => setSelectedSystem(system)}
+            >
+              <h3>{system.shortName}</h3>
+              <p>{system.title}</p>
+            </button>
+          ))}
+        </div>
       </main>
     </div>
   );
