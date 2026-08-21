@@ -16,10 +16,19 @@ public class GovernanceSystem {
     @Column(name = "system_id")
     private Long systemId;
 
-    @Column(name = "system_code", nullable = false, unique = true, length = 50)
+    @Column(
+            name = "system_code",
+            nullable = false,
+            unique = true,
+            length = 50
+    )
     private String systemCode;
 
-    @Column(name = "system_name", nullable = false, length = 150)
+    @Column(
+            name = "system_name",
+            nullable = false,
+            length = 200
+    )
     private String systemName;
 
     public GovernanceSystem() {

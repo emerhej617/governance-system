@@ -20,4 +20,10 @@ public class GovernanceSystemService {
     public List<GovernanceSystem> getAllSystems() {
         return governanceSystemRepository.findAll();
     }
+
+    public GovernanceSystem createSystem(
+            GovernanceSystem governanceSystem
+    ) {
+        return governanceSystemRepository.save(governanceSystem);
+    }
 }
