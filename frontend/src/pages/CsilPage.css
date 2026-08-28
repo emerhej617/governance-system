@@ -1,0 +1,248 @@
+.csil-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.csil-container {
+  width: min(1400px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 36px 0 80px;
+}
+
+/* =========================================================
+   BACK
+   ========================================================= */
+
+.csil-back-button {
+  border: none;
+  background: transparent;
+  color: #23477d;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 28px;
+  cursor: pointer;
+}
+
+.csil-back-button:hover {
+  color: #172f55;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.csil-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.csil-eyebrow {
+  margin: 0 0 8px;
+  color: #23477d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.csil-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.csil-add-button {
+  border: none;
+  border-radius: 9px;
+  background: #23477d;
+  color: #ffffff;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.csil-add-button:hover {
+  background: #1c3d70;
+}
+
+/* =========================================================
+   TABLE CARD
+   ========================================================= */
+
+.csil-table-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #dce3eb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 6px 18px
+    rgba(15, 23, 42, 0.05);
+}
+
+.csil-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.csil-table {
+  width: 100%;
+  min-width: 1150px;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.csil-table thead {
+  background: #eef2f7;
+}
+
+.csil-table th {
+  padding: 15px 16px;
+  text-align: left;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+  white-space: nowrap;
+  border-bottom: 1px solid #d7dee8;
+}
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.csil-table td {
+  padding: 18px 16px;
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.45;
+  vertical-align: middle;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.csil-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.csil-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.csil-system-name {
+  color: #172033;
+  font-weight: 700;
+}
+
+/* =========================================================
+   COLUMN WIDTHS
+   ========================================================= */
+
+.csil-table th:nth-child(1),
+.csil-table td:nth-child(1) {
+  min-width: 150px;
+}
+
+.csil-table th:nth-child(2),
+.csil-table td:nth-child(2) {
+  min-width: 145px;
+}
+
+.csil-table th:nth-child(3),
+.csil-table td:nth-child(3) {
+  min-width: 145px;
+}
+
+.csil-table th:nth-child(4),
+.csil-table td:nth-child(4) {
+  min-width: 145px;
+}
+
+.csil-table th:nth-child(5),
+.csil-table td:nth-child(5) {
+  min-width: 110px;
+}
+
+.csil-table th:nth-child(6),
+.csil-table td:nth-child(6) {
+  min-width: 145px;
+}
+
+.csil-table th:nth-child(7),
+.csil-table td:nth-child(7) {
+  min-width: 80px;
+  text-align: center;
+}
+
+.csil-table th:nth-child(8),
+.csil-table td:nth-child(8) {
+  min-width: 110px;
+}
+
+/* =========================================================
+   MFA STATUS
+   ========================================================= */
+
+.csil-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #eaf0f7;
+  color: #23477d;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* =========================================================
+   EMPTY / LOADING / ERROR
+   ========================================================= */
+
+.csil-message,
+.csil-empty {
+  padding: 45px;
+  text-align: center;
+  color: #64748b;
+}
+
+.csil-error {
+  margin-bottom: 18px;
+  padding: 13px 16px;
+  border: 1px solid #efc5c8;
+  border-radius: 9px;
+  background: #fff1f2;
+  color: #a33137;
+  font-size: 13px;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+  .csil-container {
+    width: calc(100% - 24px);
+  }
+
+  .csil-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .csil-header h1 {
+    font-size: 27px;
+  }
+}

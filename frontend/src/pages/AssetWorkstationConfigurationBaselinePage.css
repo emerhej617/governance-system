@@ -1,0 +1,483 @@
+.workstation-baseline-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+
+.workstation-baseline-container {
+  width: min(
+    1450px,
+    calc(100% - 48px)
+  );
+
+  margin: 0 auto;
+  padding: 34px 0 80px;
+}
+
+
+/* =========================================================
+   BACK
+   ========================================================= */
+
+.workstation-baseline-back {
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin-bottom: 28px;
+  color: #23477d;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.workstation-baseline-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+
+.workstation-baseline-eyebrow {
+  margin: 0 0 7px;
+  color: #23477d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+
+.workstation-baseline-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 31px;
+  font-weight: 700;
+}
+
+
+.workstation-baseline-description {
+  margin: 9px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+
+.workstation-baseline-add-button {
+  flex-shrink: 0;
+  height: 42px;
+  padding: 0 18px;
+  border: 1px solid #23477d;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #23477d;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.workstation-baseline-add-button:hover {
+  background: #f1f5f9;
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.workstation-baseline-error,
+.workstation-baseline-success {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+
+.workstation-baseline-error {
+  border: 1px solid #efc5c8;
+  background: #fff1f2;
+  color: #a33137;
+}
+
+
+.workstation-baseline-success {
+  border: 1px solid #b9dec7;
+  background: #f0faf4;
+  color: #28633e;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.workstation-baseline-table-card {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #dce3eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+
+.workstation-baseline-table {
+  width: 100%;
+  min-width: 1200px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+
+.workstation-baseline-table thead {
+  background: #eef2f7;
+}
+
+
+.workstation-baseline-table th {
+  padding: 15px 13px;
+  border-bottom: 1px solid #d7dee8;
+  color: #475569;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.45;
+  text-align: left;
+  text-transform: uppercase;
+  vertical-align: top;
+}
+
+
+.workstation-baseline-table td {
+  padding: 16px 13px;
+  border-bottom: 1px solid #e7ecf1;
+  color: #334155;
+  font-size: 13px;
+  line-height: 1.5;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+
+.workstation-baseline-table
+tbody
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+.workstation-baseline-table
+th:nth-child(1),
+.workstation-baseline-table
+td:nth-child(1) {
+  width: 17%;
+}
+
+
+.workstation-baseline-table
+th:nth-child(2),
+.workstation-baseline-table
+td:nth-child(2) {
+  width: 14%;
+}
+
+
+.workstation-baseline-table
+th:nth-child(3),
+.workstation-baseline-table
+td:nth-child(3) {
+  width: 16%;
+}
+
+
+.workstation-baseline-table
+th:nth-child(4),
+.workstation-baseline-table
+td:nth-child(4) {
+  width: 14%;
+}
+
+
+.workstation-baseline-table
+th:nth-child(5),
+.workstation-baseline-table
+td:nth-child(5) {
+  width: 19%;
+}
+
+
+.workstation-baseline-table
+th:nth-child(6),
+.workstation-baseline-table
+td:nth-child(6) {
+  width: 20%;
+}
+
+
+.workstation-baseline-empty,
+.workstation-baseline-loading {
+  padding: 38px !important;
+  color: #718096 !important;
+  text-align: center;
+}
+
+
+/* =========================================================
+   REMOVE
+   ========================================================= */
+
+.workstation-baseline-last-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+
+.workstation-baseline-remove-button {
+  height: 29px;
+  padding: 0 10px;
+  border: 1px solid #dfb9bc;
+  border-radius: 6px;
+  background: #fff6f6;
+  color: #a33137;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.workstation-baseline-remove-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.workstation-baseline-modal-overlay {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+  box-sizing: border-box;
+
+  background:
+    rgba(
+      15,
+      23,
+      42,
+      0.45
+    );
+}
+
+
+.workstation-baseline-modal {
+  width: min(
+    900px,
+    100%
+  );
+
+  max-height:
+    calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  padding: 28px;
+  box-sizing: border-box;
+
+  border-radius: 14px;
+  background: #ffffff;
+
+  box-shadow:
+    0 24px 70px
+    rgba(
+      15,
+      23,
+      42,
+      0.25
+    );
+}
+
+
+.workstation-baseline-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+
+.workstation-baseline-modal-header h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+
+.workstation-baseline-modal-close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 7px;
+  background: #f1f4f8;
+  color: #475569;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.workstation-baseline-form {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 17px;
+}
+
+
+.workstation-baseline-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+
+.workstation-baseline-field label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+
+.workstation-baseline-field textarea {
+  width: 100%;
+  min-height: 100px;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #ccd5df;
+  border-radius: 7px;
+
+  background: #ffffff;
+  color: #172033;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 13px;
+  line-height: 1.45;
+
+  resize: vertical;
+  outline: none;
+}
+
+
+.workstation-baseline-field textarea:focus {
+  border-color: #23477d;
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.workstation-baseline-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+
+  margin-top: 25px;
+  padding-top: 20px;
+
+  border-top: 1px solid #e5eaf0;
+}
+
+
+.workstation-baseline-cancel-button,
+.workstation-baseline-submit-button {
+  height: 42px;
+  min-width: 110px;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.workstation-baseline-cancel-button {
+  border: 1px solid #cbd5df;
+  background: #ffffff;
+  color: #475569;
+}
+
+
+.workstation-baseline-submit-button {
+  border: none;
+  background: #23477d;
+  color: #ffffff;
+}
+
+
+.workstation-baseline-cancel-button:disabled,
+.workstation-baseline-submit-button:disabled,
+.workstation-baseline-modal-close:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .workstation-baseline-container {
+    width:
+      calc(100% - 24px);
+  }
+
+
+  .workstation-baseline-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+
+  .workstation-baseline-add-button {
+    width: 100%;
+  }
+
+
+  .workstation-baseline-form {
+    grid-template-columns:
+      1fr;
+  }
+}

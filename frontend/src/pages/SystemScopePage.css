@@ -1,0 +1,248 @@
+.scope-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.scope-container {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 36px 0 80px;
+}
+
+.scope-back-button {
+  border: none;
+  background: transparent;
+  color: #23477d;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 28px;
+  cursor: pointer;
+}
+
+.scope-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.scope-eyebrow {
+  margin: 0 0 8px;
+  color: #23477d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.scope-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 32px;
+}
+
+.scope-add-button {
+  border: none;
+  border-radius: 9px;
+  background: #23477d;
+  color: white;
+  padding: 12px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.scope-table-card {
+  background: white;
+  border: 1px solid #dce3eb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 6px 18px
+    rgba(15, 23, 42, 0.05);
+}
+
+.scope-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.scope-table thead {
+  background: #eef2f7;
+}
+
+.scope-table th {
+  padding: 15px 18px;
+  text-align: left;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid #d7dee8;
+}
+
+.scope-table td {
+  padding: 18px;
+  color: #334155;
+  font-size: 14px;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.scope-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.scope-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.scope-message,
+.scope-empty {
+  padding: 45px;
+  text-align: center;
+  color: #64748b;
+}
+
+.scope-error {
+  margin-bottom: 18px;
+  padding: 13px 16px;
+  border: 1px solid #efc5c8;
+  border-radius: 9px;
+  background: #fff1f2;
+  color: #a33137;
+  font-size: 13px;
+}
+
+/* MODAL */
+
+.scope-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.scope-modal {
+  width: min(620px, 100%);
+  background: white;
+  border-radius: 16px;
+  box-shadow:
+    0 24px 70px
+    rgba(15, 23, 42, 0.25);
+}
+
+.scope-modal-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 28px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.scope-modal-header h2 {
+  margin: 0;
+}
+
+.scope-modal-header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.scope-close-button {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.scope-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 26px 28px 28px;
+}
+
+.scope-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scope-form-group label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.scope-form-group input,
+.scope-form-group select {
+  width: 100%;
+  height: 43px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border: 1px solid #ccd5df;
+  border-radius: 8px;
+  background: white;
+  color: #172033;
+  outline: none;
+}
+
+.scope-form-group input:focus,
+.scope-form-group select:focus {
+  border-color: #23477d;
+  box-shadow:
+    0 0 0 3px
+    rgba(35, 71, 125, 0.1);
+}
+
+.scope-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #e5eaf0;
+}
+
+.scope-cancel-button,
+.scope-save-button {
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.scope-cancel-button {
+  border: 1px solid #ccd5df;
+  background: white;
+  color: #475569;
+}
+
+.scope-save-button {
+  border: none;
+  background: #23477d;
+  color: white;
+}
+
+.scope-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 750px) {
+  .scope-container {
+    width: calc(100% - 24px);
+  }
+
+  .scope-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

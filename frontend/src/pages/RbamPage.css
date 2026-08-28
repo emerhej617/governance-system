@@ -1,0 +1,445 @@
+.rbam-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.rbam-container {
+  width: min(
+    1400px,
+    calc(100% - 48px)
+  );
+  margin: 0 auto;
+  padding: 36px 0 80px;
+}
+
+.rbam-back-button {
+  border: none;
+  background: transparent;
+  color: #23477d;
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 28px;
+  cursor: pointer;
+}
+
+.rbam-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.rbam-eyebrow {
+  margin: 0 0 8px;
+  color: #23477d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.rbam-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 32px;
+}
+
+.rbam-subtitle {
+  margin: 10px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.rbam-add-button {
+  border: none;
+  border-radius: 9px;
+  background: #23477d;
+  color: #ffffff;
+  padding: 12px 20px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.rbam-add-button:hover {
+  background: #1c3d70;
+}
+
+.rbam-table-card {
+  background: #ffffff;
+  border: 1px solid #dce3eb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 6px 18px
+    rgba(15, 23, 42, 0.05);
+}
+
+.rbam-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.rbam-table {
+  width: 100%;
+  min-width: 1150px;
+  border-collapse: collapse;
+}
+
+.rbam-table thead {
+  background: #eef2f7;
+}
+
+.rbam-table th {
+  padding: 15px 17px;
+  text-align: left;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #475569;
+  border-bottom:
+    1px solid #d7dee8;
+}
+
+.rbam-table td {
+  padding: 17px;
+  border-bottom:
+    1px solid #e8edf2;
+  font-size: 14px;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.rbam-table tbody
+tr:last-child td {
+  border-bottom: none;
+}
+
+.rbam-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.rbam-system-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rbam-system-cell strong {
+  color: #172033;
+}
+
+.rbam-system-cell span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.rbam-role-name {
+  color: #172033;
+}
+
+.rbam-message,
+.rbam-empty {
+  padding: 45px;
+  text-align: center;
+  color: #64748b;
+}
+
+.rbam-error {
+  margin-bottom: 18px;
+  padding: 13px 16px;
+  border: 1px solid #efc5c8;
+  border-radius: 9px;
+  background: #fff1f2;
+  color: #a33137;
+  font-size: 13px;
+}
+
+.rbam-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background:
+    rgba(15, 23, 42, 0.55);
+}
+
+.rbam-modal {
+  width: min(820px, 100%);
+  max-height:
+    calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  background: #ffffff;
+  border-radius: 16px;
+
+  box-shadow:
+    0 24px 70px
+    rgba(15, 23, 42, 0.25);
+}
+
+.rbam-modal-header {
+  padding: 24px 28px;
+
+  display: flex;
+  justify-content:
+    space-between;
+  align-items: flex-start;
+  gap: 20px;
+
+  border-bottom:
+    1px solid #e5eaf0;
+}
+
+.rbam-modal-header h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 23px;
+}
+
+.rbam-modal-header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.rbam-close-button {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 27px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.rbam-form {
+  padding: 26px 28px 28px;
+}
+
+.rbam-form-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, 1fr);
+  gap: 20px;
+}
+
+.rbam-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rbam-form-full {
+  grid-column: 1 / -1;
+}
+
+.rbam-form-group label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.rbam-form-group
+input[type="text"],
+.rbam-form-group select,
+.rbam-form-group textarea {
+  width: 100%;
+
+  border:
+    1px solid #ccd5df;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #172033;
+
+  outline: none;
+}
+
+.rbam-form-group
+input[type="text"],
+.rbam-form-group select {
+  height: 43px;
+  padding: 0 12px;
+}
+
+.rbam-form-group textarea {
+  min-height: 90px;
+  resize: vertical;
+  padding: 12px;
+  font-family: inherit;
+}
+
+.rbam-form-group input:focus,
+.rbam-form-group select:focus,
+.rbam-form-group textarea:focus {
+  border-color: #23477d;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(35, 71, 125, 0.1);
+}
+
+.rbam-form-group small {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.rbam-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.rbam-suggestions > span {
+  margin-right: 2px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.rbam-suggestions button {
+  border:
+    1px solid #ccd5df;
+
+  border-radius: 999px;
+
+  background: #f8fafc;
+  color: #334155;
+
+  padding: 5px 9px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.rbam-suggestions button:hover {
+  border-color: #23477d;
+  color: #23477d;
+}
+
+.rbam-conflict-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, 1fr);
+  gap: 9px;
+
+  padding: 14px;
+
+  border:
+    1px solid #dce3eb;
+
+  border-radius: 9px;
+  background: #f8fafc;
+}
+
+.rbam-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 10px;
+  border-radius: 7px;
+
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.rbam-checkbox input {
+  width: 16px;
+  height: 16px;
+}
+
+.rbam-checkbox span {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rbam-conflict-placeholder {
+  padding: 15px;
+
+  border:
+    1px dashed #ccd5df;
+
+  border-radius: 8px;
+
+  color: #64748b;
+  font-size: 13px;
+}
+
+.rbam-form-actions {
+  margin-top: 28px;
+
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+
+  padding-top: 20px;
+
+  border-top:
+    1px solid #e5eaf0;
+}
+
+.rbam-cancel-button,
+.rbam-save-button {
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rbam-cancel-button {
+  border:
+    1px solid #ccd5df;
+
+  background: #ffffff;
+  color: #475569;
+}
+
+.rbam-save-button {
+  border: none;
+  background: #23477d;
+  color: #ffffff;
+}
+
+.rbam-save-button:hover {
+  background: #1c3d70;
+}
+
+.rbam-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 750px) {
+  .rbam-container {
+    width:
+      calc(100% - 24px);
+  }
+
+  .rbam-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rbam-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rbam-form-full {
+    grid-column: auto;
+  }
+
+  .rbam-conflict-grid {
+    grid-template-columns: 1fr;
+  }
+}

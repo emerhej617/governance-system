@@ -1,0 +1,518 @@
+.sod-page {
+  min-height: 100vh;
+
+  background: #f4f7fb;
+
+  color: #172033;
+}
+
+
+.sod-container {
+  width: min(
+    1400px,
+    calc(100% - 48px)
+  );
+
+  margin: 0 auto;
+
+  padding: 36px 0 80px;
+}
+
+
+.sod-back-button {
+  border: none;
+
+  background: transparent;
+
+  color: #23477d;
+
+  font-weight: 700;
+
+  padding: 0;
+
+  margin-bottom: 28px;
+
+  cursor: pointer;
+}
+
+
+.sod-back-button:hover {
+  color: #172f55;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.sod-header {
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-bottom: 28px;
+}
+
+
+.sod-eyebrow {
+  margin: 0 0 8px;
+
+  color: #23477d;
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+}
+
+
+.sod-header h1 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 32px;
+}
+
+
+.sod-add-button {
+  border: none;
+
+  border-radius: 9px;
+
+  background: #23477d;
+
+  color: #ffffff;
+
+  padding: 12px 20px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+}
+
+
+.sod-add-button:hover {
+  background: #1c3d70;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.sod-table-card {
+  background: #ffffff;
+
+  border: 1px solid #dce3eb;
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 6px 18px
+    rgba(15, 23, 42, 0.05);
+}
+
+
+.sod-table-scroll {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+
+.sod-table {
+  width: 100%;
+
+  min-width: 900px;
+
+  border-collapse: collapse;
+}
+
+
+.sod-table thead {
+  background: #eef2f7;
+}
+
+
+.sod-table th {
+  padding: 15px 18px;
+
+  text-align: left;
+
+  font-size: 12px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.4px;
+
+  color: #475569;
+
+  border-bottom:
+    1px solid #d7dee8;
+}
+
+
+.sod-table td {
+  padding: 18px;
+
+  border-bottom:
+    1px solid #e8edf2;
+
+  color: #334155;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+
+  vertical-align: top;
+}
+
+
+.sod-table tbody
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+.sod-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+
+.sod-table td:first-child {
+  width: 31%;
+}
+
+
+.sod-table td:nth-child(2) {
+  width: 34%;
+}
+
+
+.sod-table td:nth-child(3) {
+  width: 35%;
+}
+
+
+.sod-message,
+.sod-empty {
+  padding: 45px;
+
+  text-align: center;
+
+  color: #64748b;
+}
+
+
+.sod-error {
+  margin-bottom: 18px;
+
+  padding: 13px 16px;
+
+  border:
+    1px solid #efc5c8;
+
+  border-radius: 9px;
+
+  background: #fff1f2;
+
+  color: #a33137;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.sod-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 1000;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 24px;
+
+  background:
+    rgba(15, 23, 42, 0.55);
+}
+
+
+.sod-modal {
+  width: min(
+    720px,
+    100%
+  );
+
+  max-height:
+    calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 24px 70px
+    rgba(15, 23, 42, 0.25);
+}
+
+
+.sod-modal-header {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 24px 28px;
+
+  border-bottom:
+    1px solid #e5eaf0;
+}
+
+
+.sod-modal-header h2 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 23px;
+}
+
+
+.sod-modal-header p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+
+.sod-close-button {
+  border: none;
+
+  background: transparent;
+
+  color: #64748b;
+
+  font-size: 27px;
+
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+
+.sod-close-button:hover {
+  color: #172033;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.sod-form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+  padding: 26px 28px 28px;
+}
+
+
+.sod-form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+.sod-form-group label {
+  color: #334155;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+
+.sod-form-group input,
+.sod-form-group textarea {
+  width: 100%;
+
+  border:
+    1px solid #ccd5df;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  outline: none;
+
+  box-sizing: border-box;
+}
+
+
+.sod-form-group input {
+  height: 43px;
+
+  padding: 0 12px;
+}
+
+
+.sod-form-group textarea {
+  min-height: 100px;
+
+  padding: 12px;
+
+  resize: vertical;
+
+  font-family: inherit;
+}
+
+
+.sod-form-group input:focus,
+.sod-form-group textarea:focus {
+  border-color: #23477d;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(35, 71, 125, 0.1);
+}
+
+
+.sod-form-group input::placeholder,
+.sod-form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.sod-form-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  margin-top: 4px;
+
+  padding-top: 20px;
+
+  border-top:
+    1px solid #e5eaf0;
+}
+
+
+.sod-cancel-button,
+.sod-save-button {
+  border-radius: 8px;
+
+  padding: 11px 20px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.sod-cancel-button {
+  border:
+    1px solid #ccd5df;
+
+  background: #ffffff;
+
+  color: #475569;
+}
+
+
+.sod-cancel-button:hover {
+  background: #f8fafc;
+}
+
+
+.sod-save-button {
+  border: none;
+
+  background: #23477d;
+
+  color: #ffffff;
+}
+
+
+.sod-save-button:hover {
+  background: #1c3d70;
+}
+
+
+.sod-save-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+  .sod-container {
+    width:
+      calc(100% - 24px);
+  }
+
+
+  .sod-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+
+  .sod-modal-overlay {
+    padding: 12px;
+  }
+
+
+  .sod-modal-header,
+  .sod-form {
+    padding-left: 20px;
+
+    padding-right: 20px;
+  }
+}

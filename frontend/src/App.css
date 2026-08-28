@@ -2,263 +2,516 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
 body {
   margin: 0;
+
   font-family:
-    Inter,
     Arial,
+    Helvetica,
     sans-serif;
+
   background: #f4f7fb;
   color: #172033;
 }
 
-button {
+button,
+input,
+select,
+textarea {
   font: inherit;
 }
 
+
+/* =========================================================
+   APP
+   ========================================================= */
+
 .app {
   min-height: 100vh;
+  background: #f4f7fb;
 }
 
-/* =========================
-   TOP BAR
-   ========================= */
 
-.topbar {
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.brand-header {
+  width: 100%;
+
   background: #ffffff;
-  border-bottom: 1px solid #e5e7eb;
-  padding: 26px 36px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
+
+  border-bottom:
+    1px solid #e1e7ef;
 }
 
-.topbar h2 {
-  margin: 0;
-  font-size: 20px;
+.brand-header-inner {
+  padding:
+    22px
+    30px;
+}
+
+.brand-header h2 {
+  margin:
+    0
+    0
+    4px;
+
   color: #172033;
+
+  font-size: 18px;
+  font-weight: 700;
 }
 
-.topbar p {
-  margin: 6px 0 0;
-  color: #6b7280;
-  font-size: 13px;
+.brand-header p {
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 12px;
 }
 
-.back-button {
-  border: none;
-  background: transparent;
-  color: #1d3557;
-  font-weight: 600;
-  cursor: pointer;
-  padding: 8px 0;
-}
 
-.back-button:hover {
-  color: #0f172a;
-}
+/* =========================================================
+   HOME
+   KEEP THIS DESIGN
+   ========================================================= */
 
-/* =========================
-   PAGE
-   ========================= */
+.home-main {
+  width:
+    min(
+      1100px,
+      calc(100% - 48px)
+    );
 
-.page-container {
-  width: min(1280px, calc(100% - 50px));
   margin: 0 auto;
-  padding: 60px 0 90px;
+
+  padding:
+    48px
+    0
+    80px;
 }
 
 .page-intro {
+  margin-bottom: 28px;
+
   text-align: center;
-  margin-bottom: 42px;
 }
 
 .page-intro h1 {
-  margin: 0;
-  font-size: 38px;
+  margin:
+    0
+    0
+    9px;
+
   color: #172033;
+
+  font-size: 31px;
+  font-weight: 700;
 }
 
 .page-intro p {
-  margin: 13px 0 0;
-  color: #6b7280;
-  font-size: 16px;
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 14px;
 }
 
-/* =========================
-   4 MAIN SYSTEMS
-   ========================= */
+
+/* =========================================================
+   HOME 4 BLUE CARDS
+   ========================================================= */
 
 .systems-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 22px;
-  width: 100%;
+
+  grid-template-columns:
+    repeat(
+      4,
+      minmax(0, 1fr)
+    );
+
+  gap: 15px;
+
+  max-width: 980px;
+
+  margin: 0 auto;
 }
 
 .system-card {
-  background: #23477d;
-  color: #ffffff;
-  border: none;
-  border-radius: 16px;
-
-  min-height: 230px;
-  padding: 36px 26px;
-
-  cursor: pointer;
+  min-height: 150px;
 
   display: flex;
+
   flex-direction: column;
+
   align-items: center;
+
   justify-content: center;
+
+  gap: 12px;
+
+  padding: 24px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: #294f89;
+
+  color: #ffffff;
 
   text-align: center;
 
+  cursor: pointer;
+
   transition:
-    transform 0.18s ease,
-    box-shadow 0.18s ease,
-    background 0.18s ease;
+    background 0.18s ease,
+    transform 0.18s ease;
 }
 
 .system-card:hover {
-  transform: translateY(-4px);
-  background: #1f3f70;
-  box-shadow: 0 12px 28px rgba(20, 45, 80, 0.18);
+  background: #23467a;
+
+  transform:
+    translateY(-2px);
 }
 
 .system-card h3 {
-  margin: 0 0 17px;
-  font-size: 26px;
+  margin: 0;
+
   color: #ffffff;
+
+  font-size: 20px;
+  font-weight: 700;
 }
 
 .system-card p {
   margin: 0;
-  font-size: 16px;
-  line-height: 1.5;
+
   color: #ffffff;
+
+  font-size: 14px;
+
+  line-height: 1.4;
 }
 
-/* =========================
-   CATEGORY PAGE
-   ========================= */
 
-.page-card {
-  background: #ffffff;
-  border: 1px solid #dbe2ea;
-  border-radius: 16px;
-  padding: 32px;
-  margin-bottom: 24px;
+/* =========================================================
+   UARF PAGE
+   ========================================================= */
+
+.uarf-main {
+  width:
+    min(
+      1100px,
+      calc(100% - 48px)
+    );
+
+  margin: 0 auto;
+
+  padding:
+    30px
+    0
+    70px;
 }
 
-.page-card h3 {
-  margin: 0 0 26px;
-  font-size: 26px;
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.module-back-button {
+  appearance: none;
+
+  border: none;
+
+  background: transparent;
+
+  color: #23477d;
+
+  padding: 0;
+
+  margin-bottom: 18px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   UARF TITLE
+   ========================================================= */
+
+.uarf-heading {
+  margin-bottom: 28px;
+
   text-align: center;
+}
+
+.uarf-heading h1 {
+  margin:
+    0
+    0
+    8px;
+
   color: #172033;
+
+  font-size: 31px;
+
+  font-weight: 700;
 }
 
-.categories-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
+.uarf-heading p {
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 14px;
 }
 
-.category-card {
+
+/* =========================================================
+   UARF CONTENT WIDTH
+   ========================================================= */
+
+.uarf-record-row,
+.uarf-grid {
   width: 100%;
-  min-height: 100px;
 
-  padding: 22px 26px;
+  max-width: 950px;
 
-  border: 1px solid #dbe2ea;
-  border-radius: 12px;
-  background: #ffffff;
+  margin-left: auto;
+
+  margin-right: auto;
+}
+
+
+/* =========================================================
+   LIVE UARF RECORD
+   FULL WIDTH = TWICE ONE NORMAL CARD
+   ========================================================= */
+
+.uarf-record-row {
+  display: block;
+
+  margin-bottom: 16px;
+}
+
+.uarf-record-row .uarf-card {
+  width: 100%;
+}
+
+
+/* =========================================================
+   OTHER SIX CARDS
+   TWO PER LINE
+   ========================================================= */
+
+.uarf-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 16px;
+}
+
+
+/* =========================================================
+   ALL UARF CARDS
+   WHITE LIKE BEFORE
+   ========================================================= */
+
+.uarf-card {
+  appearance: none;
+
+  width: 100%;
+
+  min-width: 0;
+
+  min-height: 105px;
+
+  margin: 0;
+
+  padding:
+    20px
+    24px;
 
   display: flex;
-  justify-content: space-between;
+
   align-items: center;
 
-  text-align: left;
+  justify-content: center;
+
+  border:
+    1px solid #d7e0ea;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  text-align: center;
+
+  white-space: normal;
+
   cursor: pointer;
 
+  box-shadow:
+    0 2px 6px
+    rgba(15, 23, 42, 0.02);
+
   transition:
-    background 0.15s ease,
-    border-color 0.15s ease,
-    transform 0.15s ease,
-    box-shadow 0.15s ease;
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease,
+    background 0.18s ease;
 }
 
-.category-card:hover {
-  background: #f8fafc;
-  border-color: #aebdce;
-  transform: translateY(-2px);
-  box-shadow: 0 5px 14px rgba(15, 23, 42, 0.05);
+.uarf-card:hover {
+  background: #fafcff;
+
+  border-color: #b9c7d8;
+
+  transform:
+    translateY(-2px);
+
+  box-shadow:
+    0 6px 14px
+    rgba(15, 23, 42, 0.06);
 }
 
-.category-card span {
-  max-width: 88%;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.4;
+
+/* =========================================================
+   OTHER MODULES
+   ========================================================= */
+
+.module-main {
+  width:
+    min(
+      1100px,
+      calc(100% - 48px)
+    );
+
+  margin: 0 auto;
+
+  padding:
+    30px
+    0
+    70px;
+}
+
+.module-heading {
+  margin-bottom: 26px;
+
+  text-align: center;
+}
+
+.module-heading h1 {
+  margin:
+    0
+    0
+    8px;
+
   color: #172033;
+
+  font-size: 30px;
 }
 
-.category-card strong {
-  color: #23477d;
-  font-size: 21px;
+.module-heading p {
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 14px;
 }
 
-/* =========================
+.generic-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 16px;
+}
+
+.generic-card {
+  min-height: 105px;
+
+  padding: 20px;
+
+  border:
+    1px solid #d7e0ea;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  font-weight: 600;
+
+  text-align: center;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
    RESPONSIVE
-   ========================= */
+   ========================================================= */
 
-@media (max-width: 1100px) {
-  .systems-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .system-card {
-    min-height: 190px;
-  }
-}
-
-@media (max-width: 800px) {
-  .categories-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 640px) {
-  .topbar {
-    padding: 20px;
-  }
-
-  .page-container {
-    width: calc(100% - 24px);
-    padding: 35px 0;
-  }
-
-  .page-intro {
-    margin-bottom: 28px;
-  }
-
-  .page-intro h1 {
-    font-size: 29px;
-  }
+@media (max-width: 900px) {
 
   .systems-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
   }
 
-  .system-card {
-    min-height: 165px;
+}
+
+
+@media (max-width: 650px) {
+
+  .systems-grid,
+  .uarf-grid,
+  .generic-grid {
+    grid-template-columns:
+      1fr;
   }
 
-  .system-card h3 {
-    font-size: 23px;
-  }
-
-  .system-card p {
-    font-size: 15px;
-  }
 }

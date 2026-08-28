@@ -1,0 +1,637 @@
+.inventory-scope-page {
+  min-height: 100vh;
+
+  background: #f4f7fb;
+
+  color: #172033;
+}
+
+
+.inventory-scope-container {
+  width: min(
+    1250px,
+    calc(100% - 48px)
+  );
+
+  margin: 0 auto;
+
+  padding: 34px 0 80px;
+}
+
+
+/* =========================================================
+   BACK
+   ========================================================= */
+
+.inventory-scope-back {
+  border: none;
+
+  background: transparent;
+
+  padding: 0;
+
+  margin-bottom: 28px;
+
+  color: #23477d;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.inventory-scope-header {
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 26px;
+}
+
+
+.inventory-scope-eyebrow {
+  margin: 0 0 7px;
+
+  color: #23477d;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+
+.inventory-scope-header h1 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 31px;
+
+  font-weight: 700;
+}
+
+
+.inventory-scope-add-button {
+  height: 42px;
+
+  padding: 0 18px;
+
+  border: 1px solid #23477d;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #23477d;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.inventory-scope-add-button:hover {
+  background: #f1f5f9;
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.inventory-scope-error,
+.inventory-scope-success {
+  margin-bottom: 18px;
+
+  padding: 12px 14px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+}
+
+
+.inventory-scope-error {
+  border: 1px solid #efc5c8;
+
+  background: #fff1f2;
+
+  color: #a33137;
+}
+
+
+.inventory-scope-success {
+  border: 1px solid #b9dec7;
+
+  background: #f0faf4;
+
+  color: #28633e;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.inventory-scope-table-card {
+  width: 100%;
+
+  overflow: hidden;
+
+  border: 1px solid #dce3eb;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 5px 16px
+    rgba(
+      15,
+      23,
+      42,
+      0.04
+    );
+}
+
+
+.inventory-scope-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+}
+
+
+.inventory-scope-table thead {
+  background: #eef2f7;
+}
+
+
+.inventory-scope-table th {
+  padding: 15px 14px;
+
+  border-bottom: 1px solid #d7dee8;
+
+  color: #475569;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  text-align: left;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.25px;
+}
+
+
+.inventory-scope-table td {
+  padding: 16px 14px;
+
+  border-bottom: 1px solid #e7ecf1;
+
+  color: #334155;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+  vertical-align: top;
+
+  white-space: normal;
+
+  overflow-wrap: anywhere;
+}
+
+
+.inventory-scope-table
+tbody
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+.inventory-scope-table
+tbody
+tr:hover {
+  background: #fafbfd;
+}
+
+
+/* =========================================================
+   EXACT 4 COLUMNS
+   ========================================================= */
+
+.inventory-scope-table
+th:nth-child(1),
+.inventory-scope-table
+td:nth-child(1) {
+  width: 20%;
+}
+
+
+.inventory-scope-table
+th:nth-child(2),
+.inventory-scope-table
+td:nth-child(2) {
+  width: 40%;
+}
+
+
+.inventory-scope-table
+th:nth-child(3),
+.inventory-scope-table
+td:nth-child(3) {
+  width: 18%;
+}
+
+
+.inventory-scope-table
+th:nth-child(4),
+.inventory-scope-table
+td:nth-child(4) {
+  width: 22%;
+}
+
+
+.inventory-scope-empty,
+.inventory-scope-loading {
+  padding: 38px !important;
+
+  color: #718096 !important;
+
+  text-align: center;
+
+  font-size: 13px !important;
+}
+
+
+/* =========================================================
+   REMOVE INSIDE LAST WORD COLUMN
+   ========================================================= */
+
+.inventory-scope-review-cell {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 10px;
+}
+
+
+.inventory-scope-remove-button {
+  height: 29px;
+
+  padding: 0 10px;
+
+  border: 1px solid #dfb9bc;
+
+  border-radius: 6px;
+
+  background: #fff6f6;
+
+  color: #a33137;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.inventory-scope-remove-button:hover:not(:disabled) {
+  background: #feecec;
+}
+
+
+.inventory-scope-remove-button:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   MODAL OVERLAY
+   ========================================================= */
+
+.inventory-scope-modal-overlay {
+  position: fixed;
+
+  z-index: 9999;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  background:
+    rgba(
+      15,
+      23,
+      42,
+      0.45
+    );
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.inventory-scope-modal {
+  width: min(
+    720px,
+    100%
+  );
+
+  max-height:
+    calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  padding: 28px;
+
+  box-sizing: border-box;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 24px 70px
+    rgba(
+      15,
+      23,
+      42,
+      0.25
+    );
+}
+
+
+.inventory-scope-modal-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 22px;
+}
+
+
+.inventory-scope-modal-header h2 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 25px;
+}
+
+
+.inventory-scope-modal-close {
+  width: 36px;
+
+  height: 36px;
+
+  border: none;
+
+  border-radius: 7px;
+
+  background: #f1f4f8;
+
+  color: #475569;
+
+  font-size: 24px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.inventory-scope-form {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 17px;
+}
+
+
+.inventory-scope-field {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+
+.inventory-scope-field:nth-child(2) {
+  grid-column: 1 / -1;
+}
+
+
+.inventory-scope-field label {
+  color: #334155;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+.inventory-scope-field input,
+.inventory-scope-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #ccd5df;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  font-size: 13px;
+
+  outline: none;
+}
+
+
+.inventory-scope-field input {
+  height: 42px;
+
+  padding: 0 10px;
+}
+
+
+.inventory-scope-field textarea {
+  min-height: 90px;
+
+  padding: 10px;
+
+  resize: vertical;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+
+.inventory-scope-field input:focus,
+.inventory-scope-field textarea:focus {
+  border-color: #23477d;
+
+  box-shadow:
+    0 0 0 2px
+    rgba(
+      35,
+      71,
+      125,
+      0.08
+    );
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+   ========================================================= */
+
+.inventory-scope-modal-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 25px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #e5eaf0;
+}
+
+
+.inventory-scope-cancel-button,
+.inventory-scope-submit-button {
+  height: 42px;
+
+  min-width: 110px;
+
+  padding: 0 18px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.inventory-scope-cancel-button {
+  border: 1px solid #cbd5df;
+
+  background: #ffffff;
+
+  color: #475569;
+}
+
+
+.inventory-scope-submit-button {
+  border: none;
+
+  background: #23477d;
+
+  color: #ffffff;
+}
+
+
+.inventory-scope-submit-button:hover:not(:disabled) {
+  background: #1e3f70;
+}
+
+
+.inventory-scope-cancel-button:disabled,
+.inventory-scope-submit-button:disabled,
+.inventory-scope-modal-close:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .inventory-scope-container {
+    width:
+      calc(100% - 24px);
+  }
+
+
+  .inventory-scope-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+
+  .inventory-scope-add-button {
+    width: 100%;
+  }
+
+
+  .inventory-scope-form {
+    grid-template-columns: 1fr;
+  }
+
+
+  .inventory-scope-field:nth-child(2) {
+    grid-column: auto;
+  }
+}

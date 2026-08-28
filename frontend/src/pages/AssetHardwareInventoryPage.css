@@ -1,0 +1,589 @@
+.hardware-inventory-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+
+.hardware-inventory-container {
+  width: min(
+    1450px,
+    calc(100% - 48px)
+  );
+
+  margin: 0 auto;
+  padding: 34px 0 80px;
+}
+
+
+/* =========================================================
+   BACK
+   ========================================================= */
+
+.hardware-inventory-back {
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin-bottom: 28px;
+
+  color: #23477d;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.hardware-inventory-header {
+  display: flex;
+
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 26px;
+}
+
+
+.hardware-inventory-eyebrow {
+  margin: 0 0 7px;
+
+  color: #23477d;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+
+.hardware-inventory-header h1 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 31px;
+  font-weight: 700;
+}
+
+
+.hardware-inventory-add-button {
+  height: 42px;
+
+  flex-shrink: 0;
+
+  padding: 0 18px;
+
+  border: 1px solid #23477d;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #23477d;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.hardware-inventory-add-button:hover {
+  background: #f1f5f9;
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.hardware-inventory-error,
+.hardware-inventory-success {
+  margin-bottom: 18px;
+
+  padding: 12px 14px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+}
+
+
+.hardware-inventory-error {
+  border: 1px solid #efc5c8;
+
+  background: #fff1f2;
+
+  color: #a33137;
+}
+
+
+.hardware-inventory-success {
+  border: 1px solid #b9dec7;
+
+  background: #f0faf4;
+
+  color: #28633e;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.hardware-inventory-table-card {
+  width: 100%;
+
+  overflow-x: auto;
+
+  border: 1px solid #dce3eb;
+  border-radius: 12px;
+
+  background: #ffffff;
+}
+
+
+.hardware-inventory-table {
+  width: 100%;
+
+  min-width: 1250px;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+}
+
+
+.hardware-inventory-table thead {
+  background: #eef2f7;
+}
+
+
+.hardware-inventory-table th {
+  padding: 15px 12px;
+
+  border-bottom: 1px solid #d7dee8;
+
+  color: #475569;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  line-height: 1.4;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  vertical-align: top;
+}
+
+
+.hardware-inventory-table td {
+  padding: 16px 12px;
+
+  border-bottom: 1px solid #e7ecf1;
+
+  color: #334155;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+  vertical-align: top;
+
+  overflow-wrap: anywhere;
+}
+
+
+.hardware-inventory-table
+tbody
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+.hardware-inventory-table
+th:nth-child(1),
+.hardware-inventory-table
+td:nth-child(1) {
+  width: 12%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(2),
+.hardware-inventory-table
+td:nth-child(2) {
+  width: 12%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(3),
+.hardware-inventory-table
+td:nth-child(3) {
+  width: 11%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(4),
+.hardware-inventory-table
+td:nth-child(4) {
+  width: 13%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(5),
+.hardware-inventory-table
+td:nth-child(5) {
+  width: 13%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(6),
+.hardware-inventory-table
+td:nth-child(6) {
+  width: 14%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(7),
+.hardware-inventory-table
+td:nth-child(7) {
+  width: 12%;
+}
+
+
+.hardware-inventory-table
+th:nth-child(8),
+.hardware-inventory-table
+td:nth-child(8) {
+  width: 13%;
+}
+
+
+.hardware-inventory-empty,
+.hardware-inventory-loading {
+  padding: 38px !important;
+
+  color: #718096 !important;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   DATE + REMOVE
+   ========================================================= */
+
+.hardware-inventory-date-cell {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 10px;
+}
+
+
+.hardware-inventory-remove-button {
+  height: 29px;
+
+  padding: 0 10px;
+
+  border: 1px solid #dfb9bc;
+  border-radius: 6px;
+
+  background: #fff6f6;
+
+  color: #a33137;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.hardware-inventory-remove-button:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.hardware-inventory-modal-overlay {
+  position: fixed;
+
+  z-index: 9999;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  background:
+    rgba(
+      15,
+      23,
+      42,
+      0.45
+    );
+}
+
+
+.hardware-inventory-modal {
+  width: min(
+    900px,
+    100%
+  );
+
+  max-height:
+    calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  padding: 28px;
+
+  box-sizing: border-box;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 24px 70px
+    rgba(
+      15,
+      23,
+      42,
+      0.25
+    );
+}
+
+
+.hardware-inventory-modal-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 22px;
+}
+
+
+.hardware-inventory-modal-header h2 {
+  margin: 0;
+
+  font-size: 25px;
+}
+
+
+.hardware-inventory-modal-close {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: #f1f4f8;
+
+  color: #475569;
+
+  font-size: 24px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.hardware-inventory-form {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 17px;
+}
+
+
+.hardware-inventory-field {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+
+.hardware-inventory-field label {
+  color: #334155;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+.hardware-inventory-field input {
+  width: 100%;
+
+  height: 42px;
+
+  padding: 0 10px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #ccd5df;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  font-size: 13px;
+
+  outline: none;
+}
+
+
+.hardware-inventory-field input:focus {
+  border-color: #23477d;
+}
+
+
+.hardware-inventory-field input[type="date"] {
+  cursor: pointer;
+}
+
+
+.hardware-inventory-field
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+
+.hardware-inventory-selected-date {
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+   ========================================================= */
+
+.hardware-inventory-modal-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 25px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #e5eaf0;
+}
+
+
+.hardware-inventory-cancel-button,
+.hardware-inventory-submit-button {
+  height: 42px;
+
+  min-width: 110px;
+
+  padding: 0 18px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.hardware-inventory-cancel-button {
+  border: 1px solid #cbd5df;
+
+  background: #ffffff;
+
+  color: #475569;
+}
+
+
+.hardware-inventory-submit-button {
+  border: none;
+
+  background: #23477d;
+
+  color: #ffffff;
+}
+
+
+.hardware-inventory-cancel-button:disabled,
+.hardware-inventory-submit-button:disabled,
+.hardware-inventory-modal-close:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .hardware-inventory-container {
+    width:
+      calc(100% - 24px);
+  }
+
+
+  .hardware-inventory-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+
+  .hardware-inventory-add-button {
+    width: 100%;
+  }
+
+
+  .hardware-inventory-form {
+    grid-template-columns:
+      1fr;
+  }
+}

@@ -1,0 +1,470 @@
+.uarf-form-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+
+.uarf-form-container {
+  width:
+    min(
+      1180px,
+      calc(100% - 48px)
+    );
+
+  margin: 0 auto;
+
+  padding:
+    34px
+    0
+    80px;
+}
+
+
+/* =========================================================
+   BACK
+   ========================================================= */
+
+.uarf-form-back {
+  border: none;
+
+  background: transparent;
+
+  color: #23477d;
+
+  padding: 0;
+
+  margin-bottom: 25px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.uarf-form-header {
+  margin-bottom: 28px;
+}
+
+
+.uarf-form-eyebrow {
+  margin:
+    0
+    0
+    7px !important;
+
+  color: #23477d !important;
+
+  font-size: 11px !important;
+
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+
+.uarf-form-header h1 {
+  margin:
+    0
+    0
+    8px;
+
+  color: #172033;
+
+  font-size: 31px;
+
+  font-weight: 700;
+}
+
+
+.uarf-form-header > p {
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   MAIN FORM
+   ========================================================= */
+
+.uarf-form-card {
+  overflow: hidden;
+
+  border:
+    1px solid #dce3eb;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 5px 16px
+    rgba(
+      15,
+      23,
+      42,
+      0.04
+    );
+}
+
+
+/* =========================================================
+   SECTION
+   ========================================================= */
+
+.uarf-form-section {
+  padding:
+    28px
+    30px;
+
+  border-bottom:
+    1px solid #e5eaf0;
+}
+
+
+.uarf-form-section:last-child {
+  border-bottom: none;
+}
+
+
+.uarf-section-heading {
+  margin-bottom: 22px;
+}
+
+
+.uarf-section-heading h2 {
+  margin:
+    0
+    0
+    6px;
+
+  color: #172033;
+
+  font-size: 18px;
+
+  font-weight: 700;
+}
+
+
+.uarf-section-heading p {
+  margin: 0;
+
+  color: #718096;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   FORM GRID
+   ========================================================= */
+
+.uarf-fields-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap:
+    20px
+    22px;
+}
+
+
+.uarf-field {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+.uarf-field-full {
+  grid-column:
+    1 / -1;
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.uarf-field label {
+  color: #334155;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+.uarf-field input,
+.uarf-field select,
+.uarf-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border:
+    1px solid #ccd5df;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  font-size: 14px;
+
+  outline: none;
+}
+
+
+.uarf-field input,
+.uarf-field select {
+  height: 44px;
+
+  padding:
+    0
+    12px;
+}
+
+
+.uarf-field textarea {
+  resize: vertical;
+
+  min-height: 105px;
+
+  padding:
+    12px;
+}
+
+
+.uarf-field input:focus,
+.uarf-field select:focus,
+.uarf-field textarea:focus {
+  border-color: #23477d;
+
+  box-shadow:
+    0
+    0
+    0
+    3px
+    rgba(
+      35,
+      71,
+      125,
+      0.09
+    );
+}
+
+
+/* =========================================================
+   READ ONLY
+   ========================================================= */
+
+.uarf-field input[readonly] {
+  background: #f3f6f9;
+
+  color: #556274;
+
+  cursor: default;
+}
+
+
+.uarf-field input:disabled,
+.uarf-field select:disabled {
+  background: #eef2f6;
+
+  color: #8a96a5;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   LOOKUP
+   ========================================================= */
+
+.uarf-lookup-row {
+  display: grid;
+
+  grid-template-columns:
+    minmax(
+      0,
+      1fr
+    )
+    auto;
+
+  gap: 10px;
+}
+
+
+.uarf-lookup-button {
+  min-width: 100px;
+
+  height: 44px;
+
+  padding:
+    0
+    18px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #23477d;
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+.uarf-lookup-button:hover {
+  background: #1e3f70;
+}
+
+
+.uarf-lookup-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+.uarf-lookup-success {
+  color: #397154;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+.uarf-lookup-warning {
+  color: #a45b2a;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   HINT
+   ========================================================= */
+
+.uarf-field-hint {
+  color: #7a8797;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.uarf-form-error {
+  margin-bottom: 18px;
+
+  padding:
+    13px
+    16px;
+
+  border:
+    1px solid #efc5c8;
+
+  border-radius: 9px;
+
+  background: #fff1f2;
+
+  color: #a33137;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.uarf-form-loading {
+  padding: 45px;
+
+  text-align: center;
+
+  color: #64748b;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .uarf-form-container {
+    width:
+      calc(
+        100% - 24px
+      );
+  }
+
+
+  .uarf-fields-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .uarf-field-full {
+    grid-column: auto;
+  }
+
+
+  .uarf-form-section {
+    padding:
+      22px
+      18px;
+  }
+
+
+  .uarf-lookup-row {
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .uarf-lookup-button {
+    width: 100%;
+  }
+}

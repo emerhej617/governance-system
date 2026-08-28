@@ -1,0 +1,38 @@
+﻿# FRONTEND
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ENVIRONMENT FILES
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# BACKEND
+backend/target/
+backend/.env
+backend/.env.*
+backend/src/main/resources/application-local.properties
+
+# JAVA
+*.class
+*.jar
+*.war
+*.ear
+
+# VS CODE / IDE
+.vscode/
+.idea/
+*.iml
+
+# SYSTEM FILES
+.DS_Store
+Thumbs.db
+
+# LOGS
+*.log
+logs/
+
+# TEMP FILES
+*.tmp
+*.temp
